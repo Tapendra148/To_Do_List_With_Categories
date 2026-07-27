@@ -1,0 +1,62 @@
+body{
+	font-family: Arial;
+	background-color: #eee;
+	text-align: center;
+}
+
+h1{
+	color: blue;
+}
+
+input, select, button{
+	padding: 5px;
+	font-size: 15px;
+}
+
+ul{
+	width: 300px;
+	margin: auto;
+	padding: 0;
+}
+
+li{
+	background: white;
+	border: 1px solid black;
+	margin: 5px;
+	padding: 8px;
+	list-style: none;
+	text-align: left;
+}
+
+.school{
+	border-left: 5px solid blue;
+}
+
+.home{
+	border-left: 5px solid green;
+}
+
+.work{
+	border-left: 5px solid orange;
+}
+
+li{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+li button{
+	margin-left: 5px;
+	padding: 3px 8px;
+	font-size: 12px;
+}
+
+.done{
+	background: #dfd;
+}
+
+.done span{
+	text-decoration: line-through;
+	color: gray;
+}
